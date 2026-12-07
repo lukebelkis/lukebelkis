@@ -1,3 +1,3 @@
 I do not currently use this GitHub account.
 
-My GitHub is @n0
+View my main account [here](https://github.com/n0).
